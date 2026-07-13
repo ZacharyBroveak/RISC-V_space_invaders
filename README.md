@@ -219,8 +219,8 @@ This repository is the game-logic source I authored. The following are reference
 
 The modules in this repository are the parts of the game I engineered, but the full project was a team effort. Credit for the contributions noted in the source belongs to my teammates:
 
-- **Derek Maeshiro** ([@derekmaeshiro](https://github.com/derekmaeshiro))
-- **Kuzey Kantarcioglu** ([@kuzeykantarcioglu](https://github.com/kuzeykantarcioglu))
+- **[Derek Maeshiro]** ([@derekmaeshiro](https://github.com/derekmaeshiro)) -- Haptics, Hall Sensor, and Microphone
+- **[Kuzey Kantarcioglu]** ([@kuzeykantarcioglu](https://github.com/kuzeykantarcioglu)) -- Synchronized Game Audio
 
 ---
 
